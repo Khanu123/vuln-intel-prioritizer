@@ -2,3 +2,6 @@ __pycache__/
 *.py[cod]
 .venv/
 vulnerability_priorities.md
+*.pyc
+*.egg-info/
+.pytest_cache/

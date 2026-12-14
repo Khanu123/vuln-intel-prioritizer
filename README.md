@@ -1,14 +1,10 @@
-﻿# Vulnerability Intelligence Prioritizer
+# Vulnerability Intelligence Prioritizer
+
+[![CI](https://github.com/Khanu123/vuln-intel-prioritizer/actions/workflows/tests.yml/badge.svg)](https://github.com/Khanu123/vuln-intel-prioritizer/actions/workflows/tests.yml)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 ![Report preview](docs/screenshots/report-preview.png)
 
-## At a glance
-
-| Area | Evidence |
-| --- | --- |
-| Strongest proof | CVE prioritisation logic, SLA assignment, screenshot preview, tests |
-| Start here | [docs/screenshots/report-preview.png](docs/screenshots/report-preview.png) |
-| Roadmap | [docs/roadmap.md](docs/roadmap.md) |
 Vulnerability Intelligence Prioritizer ranks vulnerabilities by severity, known exploitation, internet exposure, and asset criticality. It turns a flat CVE list into an action plan.
 
 ## Features
